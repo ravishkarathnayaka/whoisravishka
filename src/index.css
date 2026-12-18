@@ -511,3 +511,14 @@
   outline: 2px solid #00F2FE;
   outline-offset: 2px;
 }
+
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
