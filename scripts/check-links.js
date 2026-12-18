@@ -1,6 +1,10 @@
 // Verify external URLs across src/data use safe https/mailto schemes
-const fs = require('fs');
-const path = require('path');
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 const dataDir = path.join(__dirname, '..', 'src', 'data');
 const files = fs.readdirSync(dataDir).filter((f) => f.endsWith('.ts'));
