@@ -10,6 +10,8 @@ export default {
         cyberCyan: '#00F2FE',
         cyberGreen: '#00FF87',
         cyberBlack: '#05070B',
+        cyberCrimson: '#FF2A6D',
+        cyberAmber: '#FFB800',
         cyber: {
           ink: '#060709',
           dark: '#090a0f',
@@ -24,6 +26,11 @@ export default {
           muted: '#9a9894',
           dim: '#666460'
         }
+      },
+      boxShadow: {
+        'cyber-sm': '0 0 12px rgba(0, 242, 254, 0.18)',
+        'cyber-md': '0 0 24px rgba(0, 242, 254, 0.28)',
+        'ember-glow': '0 0 20px rgba(255, 77, 0, 0.30)',
       },
       fontFamily: {
         serif: ['"Playfair Display"', 'Georgia', 'serif'],
