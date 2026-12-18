@@ -698,6 +698,15 @@ export const portfolioData = {
 
   articles: [
     {
+      title: "Engineering Sub-5ms Runtime Guardrails for Multi-Agent Enterprise Systems",
+      description: "Architectural lessons from benchmarking 512 adversarial prompt, RAG poisoning, and tool-hijacking vectors across autonomous LLM pipelines.",
+      date: "Dec 18, 2026",
+      readTime: "10 min read",
+      link: "https://linkedin.com/in/ravishka-prabhath",
+      image: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&q=80&w=800",
+      tags: ["Agentic AI", "LLM Security", "OWASP LLM", "Zero Trust"]
+    },
+    {
       title: "Post-Quantum Lattice Cryptography in Zero-Trust Architectures",
       description: "Evaluating Kyber/ML-KEM lattice key encapsulation mechanisms and their real-world impact on authentication latency.",
       date: "Oct 05, 2026",
