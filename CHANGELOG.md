@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.2.0] - 2026-12-18
+
+### Added
+- **Custom React Hooks (`src/hooks/`)**: `useKeyboardShortcut`, `useIntersectionObserver`, `useScrollProgress`, `useDebouncedValue`, `useMediaQuery`, `useLocalStorage`, and `useTelemetryStream`.
+- **Cybersecurity Reference Datasets (`src/data/`)**: MITRE ATT&CK matrix, OWASP LLM Top 10 controls, CIS Kubernetes Benchmark controls, SOC telemetry feeds, CVE advisories, toolstack, and IEEE speaking engagements.
+- **Security Utility Engines (`src/utils/`)**: Weighted fuzzy project search, CVSS v3.1 base score calculator, terminal input sanitizer/tokenizer, Markdown resume generator, telemetry formatter, URL safety validator, and FNV-1a fingerprinting.
+- **Modular Security UI Components (`src/components/`)**: `ReadingProgressBar`, `MitreTechniqueChip`, `SeverityPill`, `CopyButton`, `ProjectSearchFilterBar`, `KeyboardShortcutHint`, `ThreatMetricSparkline`, `AdvisoryCard`, `SpeakingCard`, and `SectionHeader`.
+- **Quality & Security Scripts**: `scripts/audit-schemas.js` and `scripts/check-links.js`.
+
 ## [2.1.0] - 2026-11-17
 
 ### Added

@@ -107,3 +107,8 @@ npm run preview
 ## v2.1 Architecture Milestone & Security Portfolio Update
 
 This platform features 20+ cutting-edge cybersecurity, AI defense, and cloud-native systems, including eBPF EDR, Kubernetes runtime defense, LLM guardrails, and post-quantum lattice authentication.
+
+
+## v2.2.0 Telemetry, Hooks & Threat Knowledge Suite (Dec 2026)
+
+Expanded the portfolio architecture with reusable telemetry hooks, CVSS v3.1 scoring utilities, MITRE ATT&CK / OWASP LLM defensive datasets, modular security UI primitives, and automated schema/URL hygiene verification scripts.
